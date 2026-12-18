@@ -1,0 +1,8 @@
+{
+  "name": "limits",
+  "version": "0.3.0",
+  "description": "Shows your 5-hour and weekly plan limits in the status line; /limits opens a pane with bars and reset times.",
+  "author": { "name": "individuum" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

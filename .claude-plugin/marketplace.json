@@ -1,0 +1,5 @@
+{
+  "name": "claude-code-limits",
+  "owner": { "name": "individuum" },
+  "plugins": [{ "name": "limits", "source": "./" }]
+}
