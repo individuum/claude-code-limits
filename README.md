@@ -37,10 +37,11 @@ then **Add plugin**.
   with each response. It makes no model request and no network request.
 - **Updates with responses.** The percentages change after a response or when a
   window moves a whole point. While the session is idle the last reading stays.
+  A new session shows `5h – · 7d –` until its first response brings a reading.
 - **Two windows only.** The mod API reports the 5-hour and the 7-day window.
   Per-model weekly limits are not available to it.
 - **Subscriptions only.** With an API key, Bedrock, Vertex or a gateway there are
-  no plan limits, and the mod shows nothing.
+  no plan limits, and the dashes stay.
 - **The status line is text.** Claude Code puts the plugin's name in front of the
   entry and shows the entry's own text on hover, so the line stays short and the
   details live in the pane.

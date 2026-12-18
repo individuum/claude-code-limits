@@ -36,8 +36,9 @@ function resetText(iso: string | undefined, now: number): string {
 
 // Percentages only: the status line's hover text is the line itself, so anything
 // longer shows up cut off in the bar. Reset times live in the pane.
-function statusLine(list: readonly Limit[]): string | undefined {
-  if (list.length === 0) return undefined
+// A new session has no reading until its first response: dashes until then.
+function statusLine(list: readonly Limit[]): string {
+  if (list.length === 0) return Object.values(SHORT).map(name => `${name} –`).join(' · ')
   return list.map(l => `${SHORT[l.kind]} ${whole(l.percentUsed)}%`).join(' · ')
 }
 
