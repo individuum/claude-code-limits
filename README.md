@@ -8,8 +8,13 @@ It is an unofficial community plugin, not made or endorsed by Anthropic.
 ## What it shows
 
 - **Status line:** one short entry such as `5h 34% · 7d 12%`.
+
+  <img src="docs/status-line.png" alt="Status line entry: limits 5h 55% · 7d 16%" width="320">
+
 - **`/limits`:** opens a pane with a bar per limit, the percentage, and when the
   window resets (`Resets at 15:40 (in 4h 16m)`), in your local time.
+
+<img src="docs/pane.png" alt="Limits pane with a bar, percentage and reset time for the 5-hour and the weekly limit" width="361">
 
 Bars turn from green to yellow at 70 % and to red at 90 %.
 
